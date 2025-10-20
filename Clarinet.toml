@@ -5,9 +5,17 @@ authors = []
 telemetry = false
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.ft-energy-token]
+path = "contracts/ft-energy-token.clar"
+epoch = "2.1"
+
+[contracts.prosumer-registry]
+path = "contracts/prosumer-registry.clar"
+epoch = "2.1"
+
+[contracts.p2p-auction-market]
+path = "contracts/p2p-auction-market.clar"
+epoch = "2.1"
 
 [repl.analysis]
 passes = ["check_checker"]
